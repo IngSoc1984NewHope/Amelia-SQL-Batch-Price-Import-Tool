@@ -1,0 +1,40 @@
+隐藏 service id=36 name='iPad 2': show 1 -> 0
+隐藏 service id=37 name='iPad 3': show 0 -> 0
+隐藏 service id=52 name='iPad 4': show 1 -> 0
+隐藏 service id=53 name='iPad 5': show 1 -> 0
+隐藏 service id=54 name='iPad 6 (2018)': show 1 -> 0
+隐藏 service id=55 name='iPad 7 (2019)': show 1 -> 0
+隐藏 service id=56 name='iPad 8 (2020)': show 1 -> 0
+隐藏 service id=57 name='iPad Air': show 1 -> 0
+隐藏 service id=58 name='iPad Air 2': show 1 -> 0
+隐藏 service id=59 name='iPad Air 3': show 1 -> 0
+隐藏 service id=60 name='iPad Pro 9.7"': show 1 -> 0
+隐藏 service id=61 name='iPad Pro 10.5"': show 1 -> 0
+隐藏 service id=62 name='iPad Pro 11" Gen 1 (2018)': show 1 -> 0
+隐藏 service id=63 name='iPad Pro 11" Gen 2 (2020)': show 1 -> 0
+隐藏 service id=64 name='iPad Pro 12.9" Gen 3 (2015)': show 1 -> 0
+隐藏 service id=65 name='iPad Pro 12.9" Gen 4 (2017)': show 1 -> 0
+隐藏 service id=66 name='iPad Mini': show 1 -> 0
+隐藏 service id=67 name='iPad Mini 2': show 1 -> 0
+隐藏 service id=68 name='iPad Mini 3': show 1 -> 0
+隐藏 service id=69 name='iPad Mini 4': show 1 -> 0
+隐藏 service id=70 name='iPad Mini 5': show 1 -> 0
+隐藏 service id=220 name='iPad 9 (2021)': show 1 -> 0
+隐藏 service id=222 name='iPad 11 (2025)': show 1 -> 0
+隐藏 service id=223 name='iPad Air 4': show 1 -> 0
+隐藏 service id=224 name='iPad Air 5': show 1 -> 0
+隐藏 service id=225 name='iPad Air 11 (2024)': show 1 -> 0
+隐藏 service id=226 name='iPad Air 11 (2025)': show 1 -> 0
+隐藏 service id=227 name='iPad Air 13 (2024)': show 1 -> 0
+隐藏 service id=228 name='iPad Air 13 (2025)': show 1 -> 0
+隐藏 service id=229 name='iPad Mini 6': show 1 -> 0
+隐藏 service id=230 name='iPad Mini 7': show 1 -> 0
+隐藏 service id=231 name='iPad Pro 11" Gen 3 (2021)': show 1 -> 0
+隐藏 service id=232 name='iPad Pro 11" Gen 4 (2022)': show 1 -> 0
+隐藏 service id=233 name='iPad Pro 11" Gen 5 (2024)': show 1 -> 0
+隐藏 service id=234 name='iPad Pro 12.9" Gen 5 (2018)': show 1 -> 0
+隐藏 service id=235 name='iPad Pro 12.9" Gen 6 (2020)': show 1 -> 0
+隐藏 service id=236 name='iPad Pro 12.9" Gen 7 (2021)': show 1 -> 0
+隐藏 service id=237 name='iPad Pro 12.9" Gen 8 (2022)': show 1 -> 0
+隐藏 service id=238 name='iPad Pro 13" Gen 9 (2024)': show 1 -> 0
+隐藏 service id=239 name='iPad 10 (2022)': show 1 -> 0

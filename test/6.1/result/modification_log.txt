@@ -1,0 +1,21 @@
+隐藏 service id=36 name='iPad 2': show 1 -> 0
+隐藏 service id=37 name='iPad 3': show 0 -> 0
+隐藏 service id=52 name='iPad 4': show 1 -> 0
+隐藏 service id=53 name='iPad 5': show 1 -> 0
+隐藏 service id=54 name='iPad 6 (2018)': show 1 -> 0
+隐藏 service id=55 name='iPad 7 (2019)': show 1 -> 0
+隐藏 service id=56 name='iPad 8 (2020)': show 1 -> 0
+隐藏 service id=57 name='iPad Air': show 1 -> 0
+隐藏 service id=58 name='iPad Air 2': show 1 -> 0
+隐藏 service id=59 name='iPad Air 3': show 1 -> 0
+隐藏 service id=60 name='iPad Pro 9.7"': show 1 -> 0
+隐藏 service id=61 name='iPad Pro 10.5"': show 1 -> 0
+隐藏 service id=62 name='iPad Pro 11" Gen 1 (2018)': show 1 -> 0
+隐藏 service id=63 name='iPad Pro 11" Gen 2 (2020)': show 1 -> 0
+隐藏 service id=64 name='iPad Pro 12.9" Gen 3 (2015)': show 1 -> 0
+隐藏 service id=65 name='iPad Pro 12.9" Gen 4 (2017)': show 1 -> 0
+隐藏 service id=66 name='iPad Mini': show 1 -> 0
+隐藏 service id=67 name='iPad Mini 2': show 1 -> 0
+隐藏 service id=68 name='iPad Mini 3': show 1 -> 0
+隐藏 service id=69 name='iPad Mini 4': show 1 -> 0
+隐藏 service id=70 name='iPad Mini 5': show 1 -> 0
